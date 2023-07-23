@@ -20,9 +20,6 @@ Advantages of FrameFlow Modpack:
 
 **Modpack features:**
 
-![image](https://github.com/oRadiatorExtrem/FrameFlow/assets/108271500/8cdcae3e-c6dc-418a-9ca5-19ae1522149b)
-**Optional dark mode**
-
 
 FrameFlow Modpack is a performance-focused masterpiece, designed to elevate Minecraft's gameplay to new heights.
 
